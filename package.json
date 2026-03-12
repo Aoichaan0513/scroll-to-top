@@ -1,0 +1,20 @@
+{
+    "name": "scroll-to-top",
+    "description": "This extension allows you to move to the top of the page by clicking its button.",
+    "version": "1.0.0",
+    "license": "LGPL-2.1",
+    "packageManager": "yarn@4.12.0",
+    "volta": {
+        "node": "24.14.0",
+        "yarn": "4.12.0"
+    },
+    "scripts": {
+        "build": "tsc --noEmit && vite build"
+    },
+    "devDependencies": {
+        "@crxjs/vite-plugin": "^2.3.0",
+        "@types/chrome": "^0.1.37",
+        "typescript": "^5.5.3",
+        "vite": "^8.0.0"
+    }
+}

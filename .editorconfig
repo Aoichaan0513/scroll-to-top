@@ -1,0 +1,18 @@
+# 上位ディレクトリから .editorconfig 設定を継承する場合は、以下の行を削除します
+root = true
+
+#### すべてのファイル ####
+[*]
+
+# 文字エンコーディング
+charset = utf-8
+
+# 改行設定
+end_of_line = lf
+insert_final_newline = true
+
+# インデントと間隔
+indent_style = space
+indent_size = 4
+tab_width = 4
+max_line_length = 120

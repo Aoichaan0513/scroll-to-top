@@ -1,0 +1,26 @@
+import { defineConfig } from 'vite';
+import { crx, defineManifest } from '@crxjs/vite-plugin';
+
+const manifest = defineManifest({
+    manifest_version: 3,
+    name: 'Scroll to Top',
+    description: 'This extension allows you to move to the top of the page by clicking its button.',
+    version: '1.0.0',
+    icons: {
+        '16': 'assets/icons/16.png',
+        '24': 'assets/icons/24.png',
+        '32': 'assets/icons/32.png',
+        '48': 'assets/icons/48.png',
+        '64': 'assets/icons/64.png',
+        '128': 'assets/icons/128.png'
+    },
+    permissions: ['activeTab', 'scripting'],
+    background: {
+        service_worker: 'src/index.ts'
+    },
+    action: {}
+});
+
+export default defineConfig({
+    plugins: [crx({ manifest })]
+});
